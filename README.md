@@ -15,13 +15,21 @@ iOS 18 does not include AlarmKit. This build removes that dependency entirely. I
 You need a Mac, Xcode, an Apple Account, and a cable for your iPhone. This is source code, not an App Store download or a signed IPA.
 
 1. **Install Xcode** from the Mac App Store, or Apple's developer downloads if you need a version compatible with your Mac. Use Xcode 16 or newer with iOS device support for your phone. Open Xcode once, accept its license, and install the requested iOS components. You do not need to upgrade your phone to iOS 26.
-2. **Open the project.** In Finder, go to `/Users/jackduitz/CS/VibeCode/ShabbosClock` and double-click `ShabbosClock.xcodeproj`.
-3. **Add your Apple Account.** In Xcode → Settings → Accounts (called Apple Accounts in some versions), sign in. A free Personal Team can run the app on your own phone.
-4. **Set signing.** Click the blue ShabbosClock project in the left sidebar. Under TARGETS choose ShabbosClock, open Signing & Capabilities, check Automatically manage signing, and choose your Personal Team. For a first installation on your own Personal Team, change the Bundle Identifier from `com.jackduitz.shabbosclock` to your own unique identifier, for example `com.yourname.shabbosclock`. If you are updating an existing installation, keep its signing team and bundle identifier to preserve its app data. Keep the deployment target at iOS 18.0.
-5. **Connect and trust your iPhone.** Plug it into the Mac, unlock it, and choose Trust when prompted. In Xcode's run-destination menu at the top, select your actual iPhone rather than a simulator.
-6. **Enable Developer Mode if prompted.** On iPhone, open Settings → Privacy & Security → Developer Mode, enable it, restart, and confirm. This option may appear only after connecting to Xcode. If iOS asks you to trust the developer, follow its prompt under Settings → General → VPN & Device Management.
-7. **Install and launch.** Click the triangle Run button in Xcode, or press Command-R. Wait for the build and installation. Shabbos Clock should open on your phone and appear on the Home Screen.
-8. **Test without the debugger.** Stop the run in Xcode and launch Shabbos Clock directly from the iPhone Home Screen. Perform the short test below before relying on it overnight.
+2. **Download the app source.** On your Mac, open [the ShabbosClock repository](https://github.com/jduitz/ShabbosClock), click the green **Code** button, and choose **Download ZIP**. In Finder, open Downloads and double-click the ZIP to extract it if your browser has not already done so. The extracted folder is usually named `ShabbosClock-main`. No GitHub account or Terminal commands are needed for this download.
+3. **Open the project.** Open the extracted folder and double-click `ShabbosClock.xcodeproj` to open it in Xcode. Open the project file, not just the inner `ShabbosClock` source folder.
+4. **Add your Apple Account.** In Xcode → Settings → Accounts (called Apple Accounts in some versions), sign in. A free Personal Team can run the app on your own phone.
+5. **Set signing.** Click the blue ShabbosClock project in the left sidebar. Under TARGETS choose ShabbosClock, open Signing & Capabilities, check Automatically manage signing, and choose your Personal Team. For a first installation on your own Personal Team, change the Bundle Identifier from `com.jackduitz.shabbosclock` to your own unique identifier, for example `com.yourname.shabbosclock`. If you are updating an existing installation, keep its signing team and bundle identifier to preserve its app data. Keep the deployment target at iOS 18.0.
+6. **Connect and trust your iPhone.** Plug it into the Mac, unlock it, and choose Trust when prompted. In Xcode's run-destination menu at the top, select your actual iPhone rather than a simulator.
+7. **Enable Developer Mode if prompted.** On iPhone, open Settings → Privacy & Security → Developer Mode, enable it, restart, and confirm. This option may appear only after connecting to Xcode. If iOS asks you to trust the developer, follow its prompt under Settings → General → VPN & Device Management.
+8. **Install and launch.** Click the triangle Run button in Xcode, or press Command-R. Wait for the build and installation. Shabbos Clock should open on your phone and appear on the Home Screen.
+9. **Test without the debugger.** Stop the run in Xcode and launch Shabbos Clock directly from the iPhone Home Screen. Perform the short test below before relying on it overnight.
+
+**Optional: clone instead of downloading a ZIP.** If you already use Git, run the following in Terminal from the folder where you want to keep the project, then continue with step 4:
+
+```sh
+git clone https://github.com/jduitz/ShabbosClock.git
+open ShabbosClock/ShabbosClock.xcodeproj
+```
 
 **Free-account expiration:** Apple's Personal Team provisioning profiles expire after seven days. Reconnect and run from Xcode again to refresh the installation, preferably before Shabbos/Yuntif. A free development install is not a permanent distribution method. Keep the same bundle identifier to retain app data; do not delete the app when refreshing it.
 
@@ -30,8 +38,8 @@ If Xcode says your device is unsupported or cannot mount a developer image, upda
 ## First alarm and overnight use
 
 1. Tap **New alarm** and pick a time two or three minutes in the future today.
-2. Leave Repeat at **Just once** and Alarm mode at **Bedside**. Set **Ring for** to 15 seconds.
-3. Pick Dawn, Chimes, or Gentle. Tap **Preview sound** and adjust the phone's media volume while it plays. Turn your ringer to silent for this test. Check that sound comes from the phone speaker.
+2. Leave Repeat at **Just once** and select **Bedside** as the Alarm mode. Set **Ring for** to 15 seconds.
+3. Pick Dawn, Chimes, or Gentle. Tap the play triangle beside the sound controls and adjust the phone's media volume while it plays. Turn your ringer to silent for this test. Check that sound comes from the phone speaker.
 4. Save, then tap **Start bedside mode**. Leave the phone unlocked on that screen. Check that the alarm starts and stops after about 15 seconds.
 5. For weekly use, create or edit an alarm and select **Every Shabbos** (Saturday). For Yuntif, select **2 days** or **3 days** and choose the first calendar date. All days use the chosen local clock time.
 6. Before Shabbos/Yuntif, check the alarm is enabled, connect power, open bedside mode, and leave it open. Saving an alarm alone does not arm bedside playback. Use the Brightness slider in bedside mode to dim the screen without locking the phone. The app restores the previous brightness when you exit bedside mode or leave the app, and reapplies your bedside level when you return.
@@ -89,7 +97,7 @@ In both Sound library and the alarm editor, tap the triangle to play. It changes
 To preview on your Mac:
 
 1. Open `ShabbosClock.xcodeproj` in Xcode.
-2. Select the **ShabbosClock** scheme and an **iPhone 17 Pro** simulator from the run-destination menu at the top. This Mac has the iOS 26.3 simulator installed; the app still targets iOS 18 and later.
+2. Select the **ShabbosClock** scheme and an installed iPhone simulator from the run-destination menu at the top. Install an iOS simulator runtime through Xcode if needed. The app targets iOS 18 and later.
 3. Press **Command-R** to build and launch in Simulator.
 4. Open **Sound library** to test the controls, or create an alarm and scroll to **Alarm sound**.
 5. To try an import, use **Import audio from Files** and choose audio available in the simulator’s Files app.
