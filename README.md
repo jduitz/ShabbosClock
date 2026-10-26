@@ -2,12 +2,20 @@
 
 An iPhone app for alarms on Shabbos and Yuntif. Choose a one-time alarm, repeat every Saturday, or use the same time over two or three consecutive days. Requires **iOS 18 or later**.
 
+## Get access to the private repository
+
+This repository is private. Each family member needs their own free GitHub account and an invitation before they can view or download it.
+
+**For the repository owner:** Open the repository's **Settings → Collaborators → Add people**, invite each family member by GitHub username or email, and ask them to accept the invitation. See [GitHub's invitation instructions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository).
+
+**For family members:** Create a free account at [GitHub](https://github.com/signup) if needed. Sign in with the account that was invited, accept the repository invitation, and open [ShabbosClock](https://github.com/jduitz/ShabbosClock). If the link shows a **404 / Page not found**, check that you are signed into the invited account and have accepted the invitation; ask the owner to resend it if needed.
+
 ## Install on your iPhone from your Mac
 
 You need a Mac, Xcode, an Apple Account, and a cable for your iPhone. This is source code, not an App Store download or a signed IPA.
 
 1. **Install Xcode** from the Mac App Store, or Apple's developer downloads if you need a version compatible with your Mac. Use Xcode 16 or newer with iOS device support for your phone. Open Xcode once, accept its license, and install the requested iOS components. You do not need to upgrade your phone to iOS 26.
-2. **Download the app source.** On your Mac, open [the ShabbosClock repository](https://github.com/jduitz/ShabbosClock), click the green **Code** button, and choose **Download ZIP**. In Finder, open Downloads and double-click the ZIP to extract it if your browser has not already done so. The extracted folder is usually named `ShabbosClock-main`. No GitHub account or Terminal commands are needed for this download.
+2. **Download the app source.** On your Mac, sign into the GitHub account that accepted the invitation, open [the ShabbosClock repository](https://github.com/jduitz/ShabbosClock), click the green **Code** button, and choose **Download ZIP**. In Finder, open Downloads and double-click the ZIP to extract it if your browser has not already done so. The extracted folder is usually named `ShabbosClock-main`. Downloading the ZIP requires your invited GitHub account, but no Terminal commands or Git authentication setup.
 3. **Open the project.** Open the extracted folder and double-click `ShabbosClock.xcodeproj` to open it in Xcode. Open the project file, not just the inner `ShabbosClock` source folder.
 4. **Add your Apple Account.** In Xcode → Settings → Accounts (called Apple Accounts in some versions), sign in. A free Personal Team can run the app on your own phone.
 5. **Set signing.** Click the blue ShabbosClock project in the left sidebar. Under TARGETS choose ShabbosClock, open Signing & Capabilities, check Automatically manage signing, and choose your Personal Team. For a first installation on your own Personal Team, change the Bundle Identifier from `com.jackduitz.shabbosclock` to your own unique identifier, for example `com.yourname.shabbosclock`. If you are updating an existing installation, keep its signing team and bundle identifier to preserve its app data. Keep the deployment target at iOS 18.0.
@@ -16,7 +24,7 @@ You need a Mac, Xcode, an Apple Account, and a cable for your iPhone. This is so
 8. **Install and launch.** Click the triangle Run button in Xcode, or press Command-R. Wait for the build and installation. Shabbos Clock should open on your phone and appear on the Home Screen.
 9. **Test without the debugger.** Stop the run in Xcode and launch Shabbos Clock directly from the iPhone Home Screen. Follow the Lock screen test below, and test Bedside too if you plan to use it, before relying on the app overnight.
 
-**Optional: clone instead of downloading a ZIP.** If you already use Git, run the following in Terminal from the folder where you want to keep the project, then continue with step 4:
+**Optional: clone instead of downloading a ZIP.** If you already use Git, accept your invitation and configure Git authentication for your invited GitHub account first. Signing into GitHub in your browser alone does not authenticate Terminal. Then run the following from the folder where you want to keep the project and continue with step 4. For the simplest setup, use Download ZIP instead:
 
 ```sh
 git clone https://github.com/jduitz/ShabbosClock.git
