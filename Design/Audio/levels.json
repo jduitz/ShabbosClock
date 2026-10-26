@@ -1,0 +1,41 @@
+[
+  {
+    "file": "Electronic Beat.wav",
+    "decoded_source_sha256": "5df40b7144e379a99bb17c36f67b3cd4f10c4be90f28066daf37cb265799204c",
+    "output_sha256": "6541b75efe808dd8da7e84fa086185dbfefae4eb38e8468d40389ca9df489178",
+    "seconds": 9.671700680272108,
+    "sample_rate": 44100,
+    "channels": 2,
+    "trim_start_seconds": 0.1381859410430839,
+    "trim_end_seconds": 0.37786848072562357,
+    "source_rms_dbfs_after_trim": -16.409875182305008,
+    "output_rms_dbfs": -12.009327116115463,
+    "output_peak_dbfs": -0.999999525038155
+  },
+  {
+    "file": "Rhythm.wav",
+    "decoded_source_sha256": "0c710ab9abb9e913b49356da865aaf2792b750caba303f0310e15d1428ebcb51",
+    "output_sha256": "97939df643d6275ddaf76b2ac742932aa65e6c5f6aabb276b0100f8e7178d0f3",
+    "seconds": 22.749145833333333,
+    "sample_rate": 48000,
+    "channels": 2,
+    "trim_start_seconds": 0.0016666666666666668,
+    "trim_end_seconds": 0.0011875,
+    "source_rms_dbfs_after_trim": -9.933178003908601,
+    "output_rms_dbfs": -12.0,
+    "output_peak_dbfs": -2.066821996091399
+  },
+  {
+    "file": "Cabinet.wav",
+    "decoded_source_sha256": "015002b8323e10022e7016574798e85e15a3877e9f83c4f87a8a02cca01e1c27",
+    "output_sha256": "0e51920b6764a1690e317ca8061dec43e00af4d75d5f9266017c893f61ec905d",
+    "seconds": 24.021916666666666,
+    "sample_rate": 48000,
+    "channels": 2,
+    "trim_start_seconds": 0.0,
+    "trim_end_seconds": 0.026083333333333333,
+    "source_rms_dbfs_after_trim": -14.32420608653834,
+    "output_rms_dbfs": -12.00786817617189,
+    "output_peak_dbfs": -0.9999995591610306
+  }
+]

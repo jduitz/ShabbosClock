@@ -1,0 +1,254 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0000000000000000000000C8 /* ShabbosClock/AlarmEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* ShabbosClock/AlarmEditor.swift */; };
+		0000000000000000000000C9 /* ShabbosClock/AlarmPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* ShabbosClock/AlarmPlan.swift */; };
+		0000000000000000000000CA /* ShabbosClock/AlarmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* ShabbosClock/AlarmService.swift */; };
+		0000000000000000000000CB /* ShabbosClock/AlarmStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* ShabbosClock/AlarmStore.swift */; };
+		0000000000000000000000CC /* ShabbosClock/BedsideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* ShabbosClock/BedsideView.swift */; };
+		0000000000000000000000CD /* ShabbosClock/ShabbosClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000069 /* ShabbosClock/ShabbosClockApp.swift */; };
+		0000000000000000000000CE /* ShabbosClock/SoundLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006A /* ShabbosClock/SoundLibrary.swift */; };
+		0000000000000000000000CF /* ShabbosClock/Resources/Chimes.wav in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006B /* ShabbosClock/Resources/Chimes.wav */; };
+		0000000000000000000000D0 /* ShabbosClock/Resources/Dawn.wav in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006C /* ShabbosClock/Resources/Dawn.wav */; };
+		0000000000000000000000D1 /* ShabbosClock/Resources/Gentle.wav in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006D /* ShabbosClock/Resources/Gentle.wav */; };
+0000000000000000000000D2 = {isa = PBXBuildFile; fileRef = 00000000000000000000006E; };
+0000000000000000000000D3 = {isa = PBXBuildFile; fileRef = 00000000000000000000006F; };
+0000000000000000000000D4 = {isa = PBXBuildFile; fileRef = 000000000000000000000070; };
+0000000000000000000000D5 /* Electronic Beat.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000071; };
+0000000000000000000000D6 /* Rhythm.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000072; };
+0000000000000000000000D7 /* Cabinet.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000073; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000005 /* ShabbosClock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = ShabbosClock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000064 /* ShabbosClock/AlarmEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/AlarmEditor.swift; sourceTree = "<group>"; };
+		000000000000000000000065 /* ShabbosClock/AlarmPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/AlarmPlan.swift; sourceTree = "<group>"; };
+		000000000000000000000066 /* ShabbosClock/AlarmService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/AlarmService.swift; sourceTree = "<group>"; };
+		000000000000000000000067 /* ShabbosClock/AlarmStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/AlarmStore.swift; sourceTree = "<group>"; };
+		000000000000000000000068 /* ShabbosClock/BedsideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/BedsideView.swift; sourceTree = "<group>"; };
+		000000000000000000000069 /* ShabbosClock/ShabbosClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/ShabbosClockApp.swift; sourceTree = "<group>"; };
+		00000000000000000000006A /* ShabbosClock/SoundLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/SoundLibrary.swift; sourceTree = "<group>"; };
+		00000000000000000000006B /* ShabbosClock/Resources/Chimes.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ShabbosClock/Resources/Chimes.wav; sourceTree = "<group>"; };
+		00000000000000000000006C /* ShabbosClock/Resources/Dawn.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ShabbosClock/Resources/Dawn.wav; sourceTree = "<group>"; };
+		00000000000000000000006D /* ShabbosClock/Resources/Gentle.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ShabbosClock/Resources/Gentle.wav; sourceTree = "<group>"; };
+00000000000000000000006E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/NotificationAudio.swift; sourceTree = "<group>"; };
+00000000000000000000006F = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = ShabbosClock/Assets.xcassets; sourceTree = "<group>"; };
+000000000000000000000070 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShabbosClock/SoundAssets.swift; sourceTree = "<group>"; };
+000000000000000000000071 = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ShabbosClock/Resources/Electronic Beat.wav"; sourceTree = "<group>"; };
+000000000000000000000072 = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ShabbosClock/Resources/Rhythm.wav"; sourceTree = "<group>"; };
+000000000000000000000073 = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ShabbosClock/Resources/Cabinet.wav"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000064 /* ShabbosClock/AlarmEditor.swift */,
+				000000000000000000000065 /* ShabbosClock/AlarmPlan.swift */,
+				000000000000000000000066 /* ShabbosClock/AlarmService.swift */,
+				000000000000000000000067 /* ShabbosClock/AlarmStore.swift */,
+				000000000000000000000068 /* ShabbosClock/BedsideView.swift */,
+				000000000000000000000069 /* ShabbosClock/ShabbosClockApp.swift */,
+				00000000000000000000006A /* ShabbosClock/SoundLibrary.swift */,
+				00000000000000000000006B /* ShabbosClock/Resources/Chimes.wav */,
+				00000000000000000000006C /* ShabbosClock/Resources/Dawn.wav */,
+				00000000000000000000006D /* ShabbosClock/Resources/Gentle.wav */,
+				00000000000000000000006E,
+000000000000000000000070,
+00000000000000000000006F,
+000000000000000000000071,
+000000000000000000000072,
+000000000000000000000073,
+000000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* ShabbosClock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000004 /* ShabbosClock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000009 /* Build configuration list for PBXNativeTarget "ShabbosClock" */;
+			buildPhases = (
+				000000000000000000000006 /* Sources */,
+				000000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShabbosClock;
+			productName = ShabbosClock;
+			productReference = 000000000000000000000005 /* ShabbosClock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 000000000000000000000008 /* Build configuration list for PBXProject "ShabbosClock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000004 /* ShabbosClock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000D5,
+0000000000000000000000D6,
+0000000000000000000000D7,
+0000000000000000000000D3,
+0000000000000000000000CF /* ShabbosClock/Resources/Chimes.wav in Resources */,
+				0000000000000000000000D0 /* ShabbosClock/Resources/Dawn.wav in Resources */,
+				0000000000000000000000D1 /* ShabbosClock/Resources/Gentle.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000C8 /* ShabbosClock/AlarmEditor.swift in Sources */,
+				0000000000000000000000C9 /* ShabbosClock/AlarmPlan.swift in Sources */,
+				0000000000000000000000CA /* ShabbosClock/AlarmService.swift in Sources */,
+				0000000000000000000000CB /* ShabbosClock/AlarmStore.swift in Sources */,
+				0000000000000000000000CC /* ShabbosClock/BedsideView.swift in Sources */,
+				0000000000000000000000CD /* ShabbosClock/ShabbosClockApp.swift in Sources */,
+				0000000000000000000000D2,
+0000000000000000000000D4,
+0000000000000000000000CE /* ShabbosClock/SoundLibrary.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				DEVELOPMENT_TEAM = K78GJ424U8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Shabbos Clock";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jackduitz.shabbosclock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				DEVELOPMENT_TEAM = K78GJ424U8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Shabbos Clock";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jackduitz.shabbosclock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000008 /* Build configuration list for PBXProject "ShabbosClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000A /* Debug */,
+				00000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000009 /* Build configuration list for PBXNativeTarget "ShabbosClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
